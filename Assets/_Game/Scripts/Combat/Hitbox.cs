@@ -95,6 +95,10 @@ namespace DinoBrawler.Combat
                     {
                         HitstopController.Instance.Trigger(hitstopDuration);
                     }
+                    if (shakeIntensity > 0f && CameraSystem.BeltScrollCamera.Instance != null)
+                    {
+                        CameraSystem.BeltScrollCamera.Instance.AddShake(shakeIntensity);
+                    }
                 }
             }
         }
